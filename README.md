@@ -2,7 +2,10 @@
 
 Python web app behind an nginx reverse proxy on Ubuntu 24.04.
 
-## Design
+## Purpose
+Deploy, secure and monitor a small web app so a teammate can review and reproduce it. See `docs/` for the report.
+
+## Architecture
 Client -> nginx (port 80) -> app (127.0.0.1:8000, systemd service, user `webapp`)
 
 | Path | Purpose | Owner and mode |
